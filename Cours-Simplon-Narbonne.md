@@ -7,5 +7,5 @@ http://simplonline.co/dashboard/consignes/39-narbonne/254-ecrivez-vos-premiers-s
 
 Cette après midi :
 L'exercice à faire:
-Toutes les 15 minutes, pushez le code sur une nouveau dépot personnel que vous créerez pour l'occasion.
+Toutes les 30 à 45 minutes, pushez le code sur une nouveau dépot personnel que vous créerez pour l'occasion.
 http://simplonline.co/dashboard/consignes/39-narbonne/256-exercice-jquery
