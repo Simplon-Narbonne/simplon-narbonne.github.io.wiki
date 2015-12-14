@@ -1,2 +1,2 @@
 jQuery :
-[Cours 1](https://github.com/Simplon-Narbonne/simplon-narbonne.github.io/wiki/Jquery---Cours-1)
+* [Cours 1](https://github.com/Simplon-Narbonne/simplon-narbonne.github.io/wiki/Jquery---Cours-1)
