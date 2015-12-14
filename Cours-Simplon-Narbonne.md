@@ -8,4 +8,4 @@ Puis continuez en suivant ces 2 liens :
 Cette après midi :
 L'exercice à faire:
 Toutes les 30 à 45 minutes, pushez le code sur une nouveau dépot personnel que vous créerez pour l'occasion.
-http://simplonline.co/dashboard/consignes/39-narbonne/256-exercice-jquery
+* http://simplonline.co/dashboard/consignes/39-narbonne/256-exercice-jquery
