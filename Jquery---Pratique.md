@@ -7,7 +7,7 @@ Faire un page d'accueil(Home) d'un site avec:
 
 * un footer avec :
 1. à gauche le menu avec 5 ou 6 liens
-2. l'année de création tout à gauche
+2. l'année de création au centre
 3. une adresse mail ou postale à droite
 
 
