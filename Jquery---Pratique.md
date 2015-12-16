@@ -16,12 +16,15 @@ Le tous sur github avec des push's assez fréquent, c'est juste pour voir qui bl
 Correction possible : 
 
 Visuel de Patmo:
+
 http://htmlpreview.github.io/?https://github.com/simplon-patrickm/Jquery-Pratique/blob/master/index.html
 
 Le code de Patmo : 
+
 https://github.com/simplon-patrickm/Jquery-Pratique
 
 Diaporama:
+
 http://malsup.com/jquery/cycle2/
 http://sorgalla.com/jcarousel/examples/basic/
 http://css-tricks.github.io/AnythingSlider/index.html#&panel1-1&panel2-1
