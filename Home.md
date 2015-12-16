@@ -1,1 +1,1 @@
-Welcome to the simplon-narbonne.github.io wiki!
+Les cours, exercices et projets.
