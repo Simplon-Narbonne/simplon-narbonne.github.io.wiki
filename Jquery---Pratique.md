@@ -14,9 +14,11 @@ Faire un page d'accueil(Home) d'un site avec:
 Le tous sur github avec des push's assez fréquent, c'est juste pour voir qui bloque sur quoi, merci bien.
 
 Correction possible : 
+
 Visuel de Patmo:
 http://htmlpreview.github.io/?https://github.com/simplon-patrickm/Jquery-Pratique/blob/master/index.html
-Le code de Patmo
+
+Le code de Patmo : 
 https://github.com/simplon-patrickm/Jquery-Pratique
 
 Diaporama:
