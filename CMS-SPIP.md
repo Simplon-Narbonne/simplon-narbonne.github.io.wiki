@@ -1,4 +1,7 @@
-    Brèves 1.3.6 - stable
+http://www.spip-info.net/Les-fonctionnalites-de-SPIP    
+
+
+Brèves 1.3.6 - stable
     Compagnon 1.4.1 - stable
     Compresseur 1.8.11 - stable
     Dump 1.6.9 - stable
